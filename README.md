@@ -38,6 +38,7 @@ orchestrated by Turborepo.
 
 ```
 bash
+
 # 1. Install all workspace dependencies (from the repo root)
 npm install
 
